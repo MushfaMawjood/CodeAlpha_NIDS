@@ -1,0 +1,31 @@
+# Network Intrusion Detection System (NIDS)
+## Incident Response Procedure
+
+### 1. Purpose
+This procedure explains how an administrator should respond when Suricata detects suspicious network activity.
+
+### 2. Alert Monitoring
+The administrator regularly checks the Suricata fast.log file to identify generated security alerts.
+
+### 3. Alert Investigation
+When an alert appears, the administrator should:
+
+- Identify the alert message and rule ID.
+- Check the source and destination IP addresses.
+- Identify the network protocol.
+- Check the date and time of the alert.
+- Investigate whether the activity is legitimate or suspicious.
+
+### 4. Response Actions
+If suspicious activity is confirmed, the administrator may:
+
+- Block the malicious source using firewall rules.
+- Isolate the affected device from the network.
+- Investigate related network activity.
+- Record the incident for future analysis.
+
+### 5. Documentation
+All important alerts, investigation findings, and response actions should be recorded.
+
+### 6. Conclusion
+Suricata helps administrators identify potentially suspicious network activities. Reviewing alerts and taking appropriate actions helps improve network security.

@@ -1,0 +1,22 @@
+# Suricata NIDS - Detection Results
+# Private IP addresses and network details have been removed.
+
+[12/08/2026 20:25:32] ICMP Traffic Detected
+Protocol: ICMP
+Source: [LOCAL_DEVICE]
+Destination: [LOCAL_GATEWAY]
+Rule SID: 1000001
+
+[12/08/2026 20:42:54] DNS Query Detected - example.com
+Protocol: UDP
+Source: [LOCAL_DEVICE]
+Destination: [DNS_SERVER]
+Destination Port: 53
+Rule SID: 1000002
+
+[12/08/2026 20:42:54] DNS Query Detected - example.com
+Protocol: UDP
+Source: [LOCAL_DEVICE]
+Destination: [DNS_SERVER]
+Destination Port: 53
+Rule SID: 1000002
